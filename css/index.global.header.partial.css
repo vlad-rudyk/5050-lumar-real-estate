@@ -1,0 +1,71 @@
+.global__header {
+  background-color: #f8f9fa;
+}
+
+.global__header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.phone__text-ui {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.social-icons__list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social-icons__item {
+  margin: 0;
+}
+
+.social-icons__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons__icon:hover {
+  opacity: 0.7;
+}
+
+.svgIcon {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+/* МІНІМАЛЬНА (екрани <= 766px) */
+@media (max-width: 767px) {
+  .global__header {
+    display: none;
+  }
+}
+
+/* СЕРЕДНЯ (екрани > 766px і <= 990px) */
+@media (min-width: 767px) and (max-width: 990px) {
+  .global__header-inner {
+    padding: 5px 2rem;
+  }
+}
+
+/* ДЕСКТОПНА ВЕРСІЯ (min-width: 991px) */
+@media (min-width: 991px) {
+  .global__header {
+    display: block;
+  }
+
+  .global__header-inner {
+    padding: 5px 2.5rem;
+  }
+}

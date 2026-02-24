@@ -4,14 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lumar Real Estate</title>
+    <link rel="icon" href="assets/logolmr.jpg" type="image/png" />
+    <link rel="stylesheet" href="styles.css">
+    <script
+      src="https://unpkg.com/htmx.org@1.9.10"
+      integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC"
+      crossorigin="anonymous"
+    ></script>
 </head>
 <body>
     <header class="global__header" data-hx-trigger="load" data-hx-swap="outerHTML"
-      data-hx-get="components/global.header.partial.html">
-  </header>
+        data-hx-get="components/global.header.partial.html">
+    </header>
     <main>
+      <section class="global__nav-menu" data-hx-trigger="load" data-hx-swap="outerHTML"
+        data-hx-get="components/global.nav-menu.partial.html">
+      </section>
       <section class="hero" data-hx-trigger="load" data-hx-swap="outerHTML"
-        data-hx-get="components/hero.partial.html">
+        data-hx-get="components/index.hero.partial.html">
       </section>
       <section class="listings" data-hx-trigger="load" data-hx-swap="outerHTML"
         data-hx-get="components/listings.partial.html">
