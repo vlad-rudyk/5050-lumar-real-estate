@@ -1,5 +1,6 @@
 /* Імпорт всіх стилів компонентів */
 @import url('css/index.global.header.partial.css');
+@import url('css/global.nav-menu.partial.css');
 
 /* Глобальні стилі */
 * {
