@@ -1,4 +1,12 @@
 .global__nav-menu {
+  margin: 0;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-color-primary);
+}
+.global__nav-menu {
   display: flex;
   gap: 1rem;
 }
@@ -8,4 +16,37 @@
   font-weight: 500;
   transition: color 0.3s ease;
   
+}
+.global__nav-item {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.global__nav-buttons-block {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 1rem;
+  align-items: center;
+}
+.menu__item {
+  margin: 5px 7.5px;
+}
+.menu__link {
+  text-decoration: none;
+  font-size: 0.875rem;
+  display: block;
+  padding: 0;
+  margin: 0;
+  color: var(--text-color-primary);
+  text-shadow: 1.5px 1.8px 2px rgba(0,0,0,1);
+}
+
+.menu__list {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
 }
